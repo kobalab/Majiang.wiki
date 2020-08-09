@@ -1,1 +1,1 @@
-Welcome to the Majiang wiki!
+[[開発メモ]]
